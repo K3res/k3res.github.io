@@ -231,6 +231,37 @@
                                                 </a>
                                         </div>
                                 </div>
+                                <div id="cra-card" data-tags="cyber-risk management offline documentation compliance pilot self-hosted"
+                                        class="col-span-1 md:col-span-12 bg-surface-container-lowest border border-surface-variant rounded-lg p-lg flex flex-col md:flex-row justify-between gap-xl relative overflow-hidden group">
+                                        <div class="absolute top-0 right-0 w-96 h-96 bg-gradient-to-bl from-secondary-fixed/20 to-transparent rounded-bl-full opacity-50 pointer-events-none"></div>
+                                        <div class="flex flex-col gap-md z-10 max-w-2xl">
+                                                <div class="flex items-center justify-between">
+                                                        <span class="bg-surface-container text-on-surface px-3 py-1 rounded-sm font-label-sm text-caption flex items-center gap-2">
+                                                                <span aria-hidden="true" class="material-symbols-outlined text-[16px]">science</span>
+                                                                Pilot version 0.7.5
+                                                        </span>
+                                                </div>
+                                                <h3 class="font-h1 text-h1 text-on-surface mt-sm">CRA Compliance Assistant</h3>
+                                                <p class="font-body-lg text-body-lg text-on-surface-variant">
+                                                        Self hosted documentation software for organising CRA related products, releases, requirements, evidence, risks, mitigations and SBOM information. Pilot phase, for selected test users.
+                                                </p>
+                                                <div class="flex flex-wrap gap-2 mt-3">
+                                                        <span class="px-2 py-1 bg-surface-container text-caption text-on-surface-variant rounded">CRA documentation</span>
+                                                        <span class="px-2 py-1 bg-surface-container text-caption text-on-surface-variant rounded">Self hosted</span>
+                                                        <span class="px-2 py-1 bg-surface-container text-caption text-on-surface-variant rounded">SBOM</span>
+                                                        <span class="px-2 py-1 bg-surface-container text-caption text-on-surface-variant rounded">Pilot only</span>
+                                                </div>
+                                                <ul class="flex flex-col gap-3 mt-md text-body-md text-on-surface-variant">
+                                                        <li class="flex items-center gap-2"><span aria-hidden="true" class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>Products, releases and requirement documentation</li>
+                                                        <li class="flex items-center gap-2"><span aria-hidden="true" class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>Evidence, risks, mitigations and CycloneDX SBOM imports</li>
+                                                        <li class="flex items-center gap-2"><span aria-hidden="true" class="material-symbols-outlined text-secondary text-[20px]">check_circle</span>Reviews, change log and checksum based exports</li>
+                                                </ul>
+                                        </div>
+                                        <div class="flex flex-col justify-end gap-4 z-10 md:min-w-[200px]">
+                                                <a href="cra-compliance-assistant.html" class="bg-primary text-on-primary font-label-sm text-label-sm px-6 py-3 rounded flex items-center justify-center gap-2 hover:bg-on-surface-variant transition-colors">Learn More <span aria-hidden="true" class="material-symbols-outlined text-[18px]">arrow_forward</span></a>
+                                                <a href="mailto:kintsukai4contact@gmail.com?subject=CRA%20Compliance%20Assistant%20Pilot%20Access%20Request" class="border border-surface-variant text-on-surface font-label-sm text-label-sm px-6 py-3 rounded flex items-center justify-center gap-2 hover:bg-surface-container-low transition-colors">Request Pilot Access</a>
+                                        </div>
+                                </div>
                                 <div id="rustler-card" data-tags="reconnaissance web api attack-surface offensive-security windows pilot"
                                         class="col-span-1 md:col-span-12 bg-surface-container-lowest border border-surface-variant rounded-lg p-lg flex flex-col md:flex-row justify-between gap-xl relative overflow-hidden group">
                                         <div
@@ -354,6 +385,7 @@
                         const productsHeader = document.getElementById('products-header');
                         const cvssPro = document.getElementById('cvss-pro-card');
                         const rustler = document.getElementById('rustler-card');
+                        const cra = document.getElementById('cra-card');
                         const comingSoon = document.getElementById('coming-soon-section');
 
                         buttons.forEach(button => {
@@ -368,7 +400,7 @@
 
                                         // Filter Logik
                                         // Zuerst alles zurÃ¼cksetzen
-                                        [freeTools, productsSection, productsHeader, cvssPro, rustler, comingSoon]
+                                        [freeTools, productsSection, productsHeader, cvssPro, rustler, cra, comingSoon]
                                         .filter(Boolean)
                                         .forEach(el => el.classList.remove('hidden'));
 
